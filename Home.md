@@ -11,3 +11,27 @@ Isaac Hutto
 ihutto@usca.edu
 
 Hunter Floyd
+hf5@email.sc.edu
+
+## Feature List ##
+Ability for player to navigate local file structure
+Interaction with directories to move into them 
+Interact with various files to capture them as Filemon
+Look at captured Filemon
+Trading Filemon over network
+Battle Filemon
+Save game progress
+Can choose character to represent player
+
+
+## Data Required ##
+Player name
+Starting directory
+Players current directory
+Captured Filemon
+
+## Platform ##
+Python terminal
+
+## Implementation Technologies ##
+python keyboard and os modules
