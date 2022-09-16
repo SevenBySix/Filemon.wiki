@@ -1,4 +1,4 @@
-Welcome to the Filemon wiki!
+1. Welcome to the Filemon wiki!
 
 ## Project Description ##
 Filemon is a text based role playing game that takes place in the player's computers file structures and directories. A Filemon is an entity that is based on a file that is found and acquired on the players machine. Players can battle and trade their Filemons. 
@@ -25,10 +25,10 @@ Can choose character to represent player
 
 
 ## Data Required ##
-Player name
-Starting directory
-Players current directory
-Captured Filemon
+* 1. Player name
+* 1. Starting directory
+* 1. Players current directory
+* 1. Captured Filemon
 
 ## Platform ##
 Python terminal
