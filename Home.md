@@ -25,10 +25,10 @@ hf5@email.sc.edu
 
 
 ## Data Required ##
-* 1. Player name
-* 1. Starting directory
-* 1. Players current directory
-* 1. Captured Filemon
+* Player name
+* Starting directory
+* Players current directory
+* Captured Filemon
 
 ## Platform ##
 Python terminal
