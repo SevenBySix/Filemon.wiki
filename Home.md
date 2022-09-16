@@ -7,10 +7,10 @@ Filemon is a text based role playing game that takes place in the player's compu
 https://discord.gg/TuqvvjuFnJ
 
 ## Team members ##
-Isaac Hutto
+Developer - Isaac Hutto
 ihutto@usca.edu
 
-Hunter Floyd
+Developer - Hunter Floyd
 hf5@email.sc.edu
 
 ## Feature List ##
