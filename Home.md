@@ -28,7 +28,7 @@ hf5@email.sc.edu
 * Player name
 * Starting directory
 * Players current directory
-* Captured Filemon
+* Storing Captured Filemon
 
 ## Platform ##
 Python terminal
