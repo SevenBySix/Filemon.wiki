@@ -16,11 +16,11 @@ hf5@email.sc.edu
 ## Feature List ##
 * Ability for player to navigate local file structure
 * Interaction with directories to move into them 
-* Interact with various files to capture them as Filemon - Isaac Hutto
-* Look at captured Filemon - Isaac Hutto
+* Interact with various files to capture them as Filemon - Isaac Hutto ?
+* Look at captured Filemon - Isaac Hutto ?
 * Trading Filemon over network
 * Battle Filemon
-* Save game progress
+* Save game progress - Isaac Hutto
 * Can choose character to represent player
 
 
