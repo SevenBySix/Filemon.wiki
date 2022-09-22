@@ -14,13 +14,16 @@ Developer - Hunter Floyd
 hf5@email.sc.edu
 
 ## Feature List ##
-* Ability for player to navigate local file structure
-* Interaction with directories to move into them 
+* Ability for player to navigate local file structure - Addahoumi
+* Interaction with directories to move into them - Addahoumi
 * Interact with various files to capture them as Filemon 
 * Look at captured Filemon 
+* connect to other filemon session over network - Floyd
 * Trading Filemon over network - Floyd
 * Battle Filemon
 * Save game progress - Isaac Hutto
+* Save game progress to local machine - Isaac Hutto
+* Load game progress to new game session - Isaac Hutto
 * Can choose character to represent player
 
 
@@ -35,3 +38,4 @@ Python terminal
 
 ## Implementation Technologies ##
 python keyboard and os modules
+likely to use python socket ssl modules for networking.
