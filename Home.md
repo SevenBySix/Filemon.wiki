@@ -18,7 +18,7 @@ hf5@email.sc.edu
 * Interaction with directories to move into them 
 * Interact with various files to capture them as Filemon 
 * Look at captured Filemon 
-* Trading Filemon over network
+* Trading Filemon over network - Floyd
 * Battle Filemon
 * Save game progress - Isaac Hutto
 * Can choose character to represent player
