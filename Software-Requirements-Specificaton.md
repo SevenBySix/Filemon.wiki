@@ -1,13 +1,12 @@
-# IEEE-Tempate
-IEEE System Requirements Specification Template
+# Filemon
+IEEE System Requirements Specification
 
 # Software Requirements Specification
-## For  <project name>
-Version 1.0 approved
-Prepared by <author>
-<organization>
-<date created>
-
+## For  Filemon
+Version 0.01 approved
+Prepared by Jamel Addahoumi
+Team 1
+28 Oct 2022
 Table of Contents
 =================
   * [Revision History](#revision-history)
@@ -31,8 +30,10 @@ Table of Contents
     * 3.3 [Software Interfaces](#33-software-interfaces)
     * 3.4 [Communications Interfaces](#34-communications-interfaces)
   * [System Features](#system-features)
-    * 4.1 [System Feature 1](#41-system-feature-1)
-    * 4.2 [System Feature 2 (and so on)](#42-system-feature-2-and-so-on)
+    * 4.1 [Player navigation within local machine](#41-Player navigation within local machine)
+    * 4.2 [Filemon battling and capturing](#42-Filemon battling and capturing)
+    * 4.3 [Filemon Trading](#43-Filemon Trading)
+    * 4.4 [Persistent player progress](#44-Persistent player progress)
   * [Other Nonfunctional Requirements](#other-nonfunctional-requirements)
     * 5.1 [Performance Requirements](#51-performance-requirements)
     * 5.2 [Safety Requirements](#52-safety-requirements)
@@ -48,11 +49,8 @@ Table of Contents
 
 
 ## Revision History
-| Name | Date    | Reason For Changes  | Version   |
-| ---- | ------- | ------------------- | --------- |
-|      |         |                     |           |
-|      |         |                     |           |
-|      |         |                     |           |
+| Name            | Date        | Reason For Changes  | Version   |
+| Jamel Addahoumi | 28 Oct 2022 | Initial draft       | 0.01      |
 
 ## 1. Introduction
 ### 1.1 Purpose 
@@ -93,36 +91,70 @@ Describe the connections between this product and other specific software compon
 Describe the requirements associated with any communications functions required by this product, including e-mail, web browser, network server communications protocols, electronic forms, and so on. Define any pertinent message formatting. Identify any communication standards that will be used, such as FTP or HTTP. Specify any communication security or encryption issues, data transfer rates, and synchronization mechanisms.
 ## System Features
 This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.
-### 4.1 System Feature 1
+### 4.1 Player navigation within local machine
 Don’t really say “System Feature 1.” State the feature name in just a few words.
 4.1.1   Description and Priority
- Provide a short description of the feature and indicate whether it is of High, Medium, or Low priority. You could also include specific priority component ratings, such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1 to a high of 9).
+This is the highest priority feature as it must exist for all other features to work properly. This feature refers to the player being able to move their character around inside of the game world. 
 4.1.2   Stimulus/Response Sequences
- List the sequences of user actions and system responses that stimulate the behavior defined for this feature. These will correspond to the dialog elements associated with use cases.
+On the player pressing the keys on their keyboard associated with moving in different directions the in game character will move in and out of files in game and this movement will be represented in the terminal through simple text.
+The player will be able to press a keyboard button to determine where certain folders lead without moving into them.
+The player will be able to press a keyboard button to interact with and initiate battle with filemon
 4.1.3   Functional Requirements
  Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.
- 
- Each requirement should be uniquely identified with a sequence number or a meaningful tag of some kind.
+The game will need to be able to scan files and directories on the local machine.
+The game will need to be able to track where the players current location is within the users directories
+The game will need to output text to the terminal the game is running on such that the player can intuitively navigate around within the game
+The game will need to be able to get keyboard input from the user
+The game will need to determine if it's process has permission to access any files or directories that the player attempts to access before the game tries to access them. 
 
-### 4.2 System Feature 2 (and so on)
+### 4.2 Filemon battling and capturing
+4.2.1   Description and Priority
+This feature refers to being able to use captured filemon to battle and capture other filemon. This is a high priority feature because it is the core gameplay
+4.2.2   Stimulus/Response Sequences
+The player will use keyboard keys to navigate in battle menus to choose the action their filemon will take during the battle with the opposing filemon
+Upon choosing varying options such has fight or run the game will respond accordingly
+4.2.3   Functional Requirements
+ Itemize the detailed functional requirements associated with this feature. These are the software capabilities that must be present in order for the user to carry out the services provided by the feature, or to execute the use case. Include how the product should respond to anticipated error conditions or invalid inputs. Requirements should be concise, complete, unambiguous, verifiable, and necessary. Use “TBD” as a placeholder to indicate when necessary information is not yet available.
+The game must get keyboard input from the user
+The game must keep track of the battle action that the player currently has selected
+The game must use attributes from the user system to generate filemon
+The game must use attributes from filemon in execution of battle actions
+The game must be able to go back to the overworld after battles
+### 4.3 Filemon Trading
+4.3.1   Description and Priority
+This feature refers to connecting to another on-going game session on another machine and trading filemon back and forthThis feature is medium priority because it adds significant enjoyment and complexity to the game but is difficult to implement. 
+4.3.2   Stimulus/Response Sequences
+The game must have a text based ui for selecting filemon to trade, therefore on presses of certain keyboard keys the game must scroll through and display obtained filemon for the user and also be able to display those filemons attributes
+4.3.3   Functional Requirements
+Trading will require networking with other machines running the game. This will likely be achieved by a server executable being included in the project that game clients can connect to. 
+Other requirements TBD1
+### 4.4 Persistent player progress
+4.4.1   Description and Priority
+This refers to saving and loading player progress. This feature is high priority because it is critical to the players enjoyment of the game
+4.4.2   Stimulus/Response Sequences
+On pressing the keyboard bindings for saving and loading progress will be saved and loaded from a file in the games root directory
+4.4.3   Functional Requirements
+The game will need to write progress to a file in the games directory
+The game will need to read progress from that same file and populate in game objects based on its content
 
 ## Other Nonfunctional Requirements
 ### 5.1 Performance Requirements
-If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.
+With the game being text based and running in a terminal window local hardware does not need to be high end.
 ### 5.2 Safety Requirements
-Specify those requirements that are concerned with possible loss, damage, or harm that could result from the use of the product. Define any safeguards or actions that must be taken, as well as actions that must be prevented. Refer to any external policies or regulations that state safety issues that affect the product’s design or use. Define any safety certifications that must be satisfied.
+Addiction may result from Filemon. Players may need to be reminded to take breaks and touch grass. 
 ### 5.3 Security Requirements
-Specify any requirements regarding security or privacy issues surrounding use of the product or protection of the data used or created by the product. Define any user identity authentication requirements. Refer to any external policies or regulations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.
+All data used by the game is saved only on the players local machine. Generated Filemon are made based on properties of files and are not the users files themselves. The games code is also open source. 
 ### 5.4 Software Quality Attributes
-Specify any additional quality characteristics for the product that will be important to either the customers or the developers. Some to consider are: adaptability, availability, correctness, flexibility, interoperability, maintainability, portability, reliability, reusability, robustness, testability, and usability. Write these to be specific, quantitative, and verifiable when possible. At the least, clarify the relative preferences for various attributes, such as ease of use over ease of learning.
+The game must be run using python 3.10. The user will also have to be somewhat fluent in how video games usually work since text based games can sometimes not very be user friendly since they do not have clean crisp ui elements. Setting up the server element for the games trading function will also likely require some intuition from the user
 ### 5.5 Business Rules
-List any operating principles about the product, such as which individuals or roles can perform which functions under specific circumstances. These are not functional requirements in themselves, but they may imply certain functional requirements to enforce the rules.
+TBD2
 
 ## Other Requirements
-Define any other requirements not covered elsewhere in the SRS. This might include database requirements, internationalization requirements, legal requirements, reuse objectives for the project, and so on. Add any new sections that are pertinent to the project.
+The game assumes the user is running the game on a windows or linux operating system
 ### Appendix A: Glossary
-Define all the terms necessary to properly interpret the SRS, including acronyms and abbreviations. You may wish to build a separate glossary that spans multiple projects or the entire organization, and just include terms specific to a single project in each SRS.
+Filemon - An in game entity generated based on attributes of files on a users computer
 ### Appendix B: Analysis Models
-Optionally, include any pertinent analysis models, such as data flow diagrams, class diagrams, state-transition diagrams, or entity-relationship diagrams.
+N/A
 ### Appendix C: To Be Determined List
-Collect a numbered list of the TBD (to be determined) references that remain in the SRS so they can be tracked to closure.
+TBD1 - Team 1's networking division is still making active progress on making a server and client python script talk to eachother, and this progress is not yet reflected in the state of the game
+TBD2 -  We have no business rules
