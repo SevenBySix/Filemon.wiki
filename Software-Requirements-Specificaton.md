@@ -49,7 +49,8 @@ Table of Contents
 
 
 ## Revision History
-| Name            | Date        | Reason For Changes  | Version   |\n
+| Name            | Date        | Reason For Changes  | Version   |
+
 | Jamel Addahoumi | 28 Oct 2022 | Initial draft       | 0.01      |
 
 ## 1. Introduction
