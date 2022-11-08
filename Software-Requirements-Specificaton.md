@@ -92,7 +92,6 @@ Describe the requirements associated with any communications functions required 
 ## System Features
 This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.
 ### 4.1 Player navigation within local machine
-Don’t really say “System Feature 1.” State the feature name in just a few words.
 4.1.1   Description and Priority
 This is the highest priority feature as it must exist for all other features to work properly. This feature refers to the player being able to move their character around inside of the game world. 
 4.1.2   Stimulus/Response Sequences
