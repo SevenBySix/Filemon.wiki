@@ -123,7 +123,6 @@ python 3.10 will be the minimum python version
 It is intended for data to be sent to and from a server and client executable in ftp for the purpose of trading filemon
 
 ## System Features
-This template illustrates organizing the functional requirements for the product by system features, the major services provided by the product. You may prefer to organize this section by use case, mode of operation, user class, object class, functional hierarchy, or combinations of these, whatever makes the most logical sense for your product.
 
 ### 4.1 Player navigation within local machine
 4.1.1   Description and Priority
