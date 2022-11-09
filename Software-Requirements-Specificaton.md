@@ -125,17 +125,17 @@ It is intended for data to be sent to and from a server and client executable in
 ## System Features
 
 ### 4.1 Player navigation within local machine
-4.1.1   Description and Priority
+### 4.1.1   Description and Priority
 
 This is the highest priority feature as it must exist for all other features to work properly. This feature refers to the player being able to move their character around inside of the game world. 
 
-4.1.2   Stimulus/Response Sequences
+### 4.1.2   Stimulus/Response Sequences
 
 On the player pressing the keys on their keyboard associated with moving in different directions the in game character will move in and out of files in game and this movement will be represented in the terminal through simple text.
 The player will be able to press a keyboard button to determine where certain folders lead without moving into them.
 The player will be able to press a keyboard button to interact with and initiate battle with filemon
 
-4.1.3   Functional Requirements
+### 4.1.3   Functional Requirements
 
 The game will need to be able to scan files and directories on the local machine.
 The game will need to be able to track where the players current location is within the users directories
@@ -145,16 +145,16 @@ The game will need to determine if it's process has permission to access any fil
 
 ### 4.2 Filemon battling and capturing
 
-4.2.1   Description and Priority
+### 4.2.1   Description and Priority
 
 This feature refers to being able to use captured filemon to battle and capture other filemon. This is a high priority feature because it is the core gameplay
 
-4.2.2   Stimulus/Response Sequences
+### 4.2.2   Stimulus/Response Sequences
 
 The player will use keyboard keys to navigate in battle menus to choose the action their filemon will take during the battle with the opposing filemon
 Upon choosing varying options such has fight or run the game will respond accordingly
 
-4.2.3   Functional Requirements
+### 4.2.3   Functional Requirements
 
 The game must get keyboard input from the user
 The game must keep track of the battle action that the player currently has selected
@@ -164,30 +164,30 @@ The game must be able to go back to the overworld after battles
 
 ### 4.3 Filemon Trading
 
-4.3.1   Description and Priority
+### 4.3.1   Description and Priority
 
 This feature refers to connecting to another on-going game session on another machine and trading filemon back and forthThis feature is medium priority because it adds significant enjoyment and complexity to the game but is difficult to implement. 
 
-4.3.2   Stimulus/Response Sequences
+### 4.3.2   Stimulus/Response Sequences
 
 The game must have a text based ui for selecting filemon to trade, therefore on presses of certain keyboard keys the game must scroll through and display obtained filemon for the user and also be able to display those filemons attributes
 
-4.3.3   Functional Requirements
+### 4.3.3   Functional Requirements
 
 Trading will require networking with other machines running the game. This will likely be achieved by a server executable being included in the project that game clients can connect to. 
 Other requirements TBD1
 
 ### 4.4 Persistent player progress
 
-4.4.1   Description and Priority
+### 4.4.1   Description and Priority
 
 This refers to saving and loading player progress. This feature is high priority because it is critical to the players enjoyment of the game
 
-4.4.2   Stimulus/Response Sequences
+### 4.4.2   Stimulus/Response Sequences
 
 On pressing the keyboard bindings for saving and loading progress will be saved and loaded from a file in the games root directory
 
-4.4.3   Functional Requirements
+### 4.4.3   Functional Requirements
 
 The game will need to write progress to a file in the games directory
 The game will need to read progress from that same file and populate in game objects based on its content
